@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Creature Search App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Creature Finder</h1>
+
+    <div class="input-container">
+        <input id="search-input" required>
+        <button id="search-button">Search</button>
+    </div>
+
+    <div id="main-content">
+        <div id="creature-info">
+            <div id="name-id">
+                <h3 id="creature-name"></h3>
+                <p id="creature-id"></p>
+            </div>
+            <div id="wht">
+                <div class="column">
+                    <p id="weight"></p>
+                    <p id="height"></p>
+                </div>
+                <div class="column">
+                    <p id="types"></p>
+                </div>
+            </div>
+
+            <div id="special">
+                <p id="special-name"></p>
+                <p id="special-description"></p>
+            </div>
+
+            <div id="divider"></div>
+            
+            <div id="stats">
+                <div class="column">
+                    <p id="hp"></p>
+                    <p id="attack"></p>
+                    <p id="defense"></p>
+                </div>
+                <div class="column">
+                    <p id="special-attack"></p>
+                    <p id="special-defense"></p>
+                    <p id="speed"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="creature-list-wrapper">
+            <h3>Creatures List</h3>
+            <div id="creatures-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

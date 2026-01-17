@@ -1,0 +1,222 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  background-color: #1a4975;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+}
+
+h1{
+    font-family: "Jacquard 24", system-ui;
+    font-size: 4rem;
+    color: #17e74e;
+    text-shadow: 
+        0 0 2px #0a5c24,
+        0 0 5px #17e74e; 
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#search-button{
+    border: none;
+    text-align: center;
+    padding: 12px 30px;
+    font-family: "Jersey 10", sans-serif;
+    font-size: 1.5rem;
+    color: #0a5c24;
+    background-color: #17e74e;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+#search-button:hover{
+    background-color: #13b93d;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+#search-input{
+    font-family: "Jersey 10", sans-serif;
+    background-color: #2d5f87;
+    font-size: 2rem;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    outline: none;
+    border: 2px solid #2d5f87;
+    color: #dbf9d8;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 35rem;
+    margin-bottom: 3rem;  /* Increased from 2rem */
+}
+
+/* Main content container */
+#main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    max-width: 35rem;
+}
+
+#creature-info{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #2d5f87;
+    width: 100%;
+    max-width: 35rem;  /* Mobile: flexible up to 35rem */
+    font-size: 1.75rem;
+    font-family: "Jersey 10", sans-serif;
+    background-color: #2d5f87;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+#special-name, #creature-name{
+    color: #17e74e;
+}
+
+#name-id{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+#creature-name{
+    margin: 0;
+    font-size: 2.25rem;
+}
+
+#creature-id{
+    color: #dbf9d8;
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+#wht{
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+#weight, #height, #types{
+    margin: 0;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+p{
+    color: #dbf9d8;
+}
+
+#stats{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2.5rem;
+    font-size: 2.25rem;
+}
+
+#special{
+    margin: 0;
+}
+
+#special-name{
+    margin-bottom: 0;
+}
+
+#special-description{
+    margin-top: 0;
+}
+
+#divider{
+    margin: 1.5rem 0;
+    height: 0;
+    border: 2px solid #17e74e;
+}
+
+#creature-list-wrapper{
+    font-family: "Jersey 10", sans-serif;
+    color: #fff;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#creature-list-wrapper h3 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 0;  /* Added */
+}
+
+#creatures-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    font-family: "Jersey 10", sans-serif;
+    color: #fff;
+    font-size: 1.5rem;
+    width: 100%;
+    justify-items: center;
+    padding: 0;  /* Remove any default padding */
+    margin: 0;   /* Remove any default margin */
+}
+
+.creature-item:hover{
+    color:#17e74e;
+}
+
+/* Desktop layout - side by side */
+@media (min-width: 1024px) {
+    #main-content {
+        flex-direction: row;
+        width: 100%;
+        max-width: none;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 3rem;
+        padding: 0 2rem;
+    }
+    
+    #creature-info {
+        flex: 0 0 38rem;  /* Changed from 30rem to 35rem */
+        width: 38rem;
+        max-width: 38rem;
+    }
+    
+    #creature-list-wrapper {
+        flex: 0 0 auto;
+        width: auto;
+        min-width: 0;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+    
+    #creatures-list {
+        grid-template-columns: repeat(3, 1fr);
+        width: auto;
+        min-width: 600px;
+        padding: 1.5rem;
+        box-sizing: border-box;
+    }
+}
